@@ -1,4 +1,4 @@
-# [Your Full Name]: FOOP Portfolio
+# Mohammad Mhudziemar P. Sali: FOOP Portfolio
 
 > One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
 
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm Mohammad. In two or three sentences, tell the reader who you are and what you hope to take in college.
 
 ---
 
