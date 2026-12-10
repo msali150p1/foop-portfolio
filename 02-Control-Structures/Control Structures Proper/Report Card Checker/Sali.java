@@ -4,29 +4,63 @@ public class Sali{
     public static void main(String[] args){
         Scanner input = new Scanner(System.in);
         
-        char choice = input.next().charAt(0);
+        String name = input.nextLine();
         
-        double minimumFare = 13.00;
-        double discountFare = minimumFare - (minimumFare * 0.20);
-        double normalFare = 0;
+        int q1 = input.nextInt();
+        int q2 = input.nextInt();
+        int q3 = input.nextInt();
+        int q4 = input.nextInt();
         
-        if (choice == 'S'){
-            System.out.println("Passenger: Student");
-            normalFare = discountFare;
-        } else if (choice == 'C'){
-            System.out.println("Passenger: Senior Citizen");
-            normalFare = discountFare;
-        } else if(choice == 'P'){
-            System.out.println("Passenger: PWD");
-            normalFare = discountFare;
-        } else if(choice == 'R'){
-            System.out.println("Passenger: Regular");
-            normalFare = minimumFare;    
+        double average = (q1+q2+q3+q4) / 4.0;
+        
+        String descriptor;
+        
+        if (average >= 90){
+            descriptor = "Outstanding";
         }
-         
-        System.out.printf("Fare: P%.2f", normalFare);
+        else if (average >= 85){
+            descriptor = "Very Satisfactory";
+        }
+        else if (average >= 80){
+            descriptor = "Satisfactory";
+        }
+        else if (average >= 75){
+            descriptor = "Fairly Satisfactory";
+        }
+        else {
+            descriptor = "Did Not Meet Expectations";
+        }
+        
+        String remarks;
+        
+        if (average >= 75){
+            remarks = "Passed";
+        }
+        else {
+        remarks = "Failed";
+        }
+        
+        String honor;
+        
+        if (average >= 98){
+            honor = "With Highest Honors";
+        }
+        else if (average >= 95){
+            honor = "With High Honors";
+        }
+        else if (average >= 90){
+            honor = "With Honors";
+        }
+        else{
+            honor = "None";
+        }
+        
+        System.out.println("Name: " + name);
+        System.out.printf("Average: %.2f%n", average);
+        System.out.println("Descriptor: " + descriptor);
+        System.out.println("Remarks: " + remarks);
+        System.out.println("Honor: " + honor);
         
         input.close();
-        
     }
 }
