@@ -1,11 +1,18 @@
-public class Sali{
-    public static void main (String[] args){
-        String route = "Matina - Roxas";
-        int minimum_fare = 13;
-        int seats = 22;
-        
-        System.out.println("Route: " + route);
-        System.out.println("Minimum Fare: P"+ minimum_fare);
-        System.out.println("Seats: " + seats);
-    }
+import java.util.Scanner;
+
+  public class Sali{
+  public static void main(String[] args){
+    Scanner input = new Scanner(System.in);
+    
+    String name = input.nextLine();
+    double weeklyallowance = input.nextDouble();
+    
+    double dailyallowance = weeklyallowance / 5;
+    
+    System.out.println("Name: "+ name);
+    System.out.printf("Weekly Allowance: P%.2f%n", weeklyallowance);
+    System.out.printf("Daily Allowance: P%.2f%n", dailyallowance);
+    
+    input.close();
+ }
 }
