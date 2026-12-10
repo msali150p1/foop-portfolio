@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm Mohammad. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm Mohammad. A learner from 12 Pre-CS Borgia. Throughout this year I am learning programming through Java and the fundamentals of programming. AS preparing for college , I hope for a course that suits me from my interest and where I can discover and develop.  
 
 ---
 
@@ -38,14 +38,14 @@ Hi! I'm Mohammad. In two or three sentences, tell the reader who you are and wha
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
-
+### Before and after
+Before this strand, I thought programming was all about coding and fixing where the bugs were.
+Now, programming for me is were I learned how to think logically , solve problems step by step , and identifying bugs and errors 
 ### The program I'm proudest of
-...
+...is where I am able to be familiar with these syntax and the methods that I can easily use for my programs. Such as calculating , decision and format which I can type these with confidence.
 
 ### The program that almost made me give up
-...
+...are the 
 
 ---
 
@@ -54,8 +54,8 @@ Now, programming for me is ...
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- I learned how to use variables , data types , user inputs and also operations in java which i am now familiar on displaying outputs and formatting...
+-  (name the exact activity)
 - **My best program here:** [link to the file](01-Java-Basics)
 
 ### Topic 2: Control Structures
