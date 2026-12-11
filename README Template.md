@@ -39,13 +39,13 @@ Hi! I'm Mohammad. A learner from 12 Pre-CS Borgia. Throughout this year I am lea
 
 ### Before and after
 ### Before and after
-Before this strand, I thought programming was all about coding and fixing where the bugs were.
-Now, programming for me is were I learned how to think logically , solve problems step by step , and identifying bugs and errors 
+Before this strand, I thought programming was all about coding and fixing bugs in some simple way.
+Now, programming for me is were I learned how to think logically , solve problems step by step , and identifying bugs and errors.
 ### The program I'm proudest of
 ...is where I am able to be familiar with these syntax and the methods that I can easily use for my programs. Such as calculating , decision and format which I can type these with confidence.
 
 ### The program that almost made me give up
-...are the 
+...is when trying to know what to do and identify its problem
 
 ---
 
@@ -55,7 +55,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 1: Java Basics
 - I learned how to use variables , data types , user inputs and also operations in java which i am now familiar on displaying outputs and formatting...
--  (name the exact activity)
+-  (BMI Check(Easy))
 - **My best program here:** [link to the file](01-Java-Basics)
 
 ### Topic 2: Control Structures
