@@ -54,29 +54,29 @@ Now, programming for me is were I learned how to think logically , solve problem
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- I learned how to use variables , data types , user inputs and also operations in java which i am now familiar on displaying outputs and formatting...
--  (BMI Check(Easy))
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** I learned how to use variables , data types , user inputs and also operations in java which i am now familiar on displaying outputs and formatting...
+- **What was hard, and what helped:** I found the Samal Day Budget Trip(Hard) its formatting and outputting initially challenging and after attempts of running the program I was able to practice out the format like %-14s and %12.2f finally able to format the program properly.
+- **My best program here:** [BMI Check](https://github.com/msali150p1/foop-portfolio/blob/main/01-Java-Basics/BMI%20check(Easy)/BMI.java)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned how to use conditional statements and loops that controls the program. Such as making decisions using if-else and switch and loops that repeats instructions.
+- **What was hard, and what helped:** I found the Library Fine Checker quite challenging because I was mistaken the difference using "" and '' because one uses for string values while the other uses specifically for char values. And by how I was still able to complete it by practicing the conditions and testing the program and still careful for formatting the output.
+- **My best program here:** [link to the file](https://github.com/msali150p1/foop-portfolio/blob/main/02-Control-Structures/Control%20Structures%20Proper/Library%20Fine%20Checker/Sali.java)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned to create methods to organize a code into small reusable parts and learning how arrays can store multiple values using a single variable making more easier to manage the data.
+- **What was hard, and what helped:** I found the Grade Classification more Challenging because of trying to understand how arrays work , the loops and the formatting output messed up. What helped me is that how I learned the for loop works together with the if-else statement to check each grade and count the passing and failing results.   (name the exact activity)
+- **My best program here:** [link to the file](https://github.com/msali150p1/foop-portfolio/tree/main/03-Methods-and-Arrays/Grade%20Classification)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:**  learned how to make classes and objects in Java and how they can help organize information and functions. Adding multiple files and get to know about the constructors, private attributes, getters, setters, and methods.
+- **What was hard, and what helped:** The Coop Item activity was more challenging and difficult because of understanding the constructors, private attributes, getters, and setters work together into this problem. What is helped is that I reviewed each method and its purpose and after multiple errors and running program attempts , it has improve my understanding the of its purpose.
+- **My best program here:** [link to the file](https://github.com/msali150p1/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** I learned Inheritance works because it allows one class to reuse all the same attributes and methods used from another class. I understood how parenting works with the child classes using the extends , using super() and override methods to add information.
+- **What was hard, and what helped:** The School Coop Item(Inheritance) activity because I am still processing on how does the super() work with the method overriding  the work inside the program and having much typos and output errors on the running program. But what helped me to understand to review the purpose of child classes , through practice and multiple attempts, I gradually understood how inheritance helps organize code and avoid repeating the same instructions.
+- **My best program here:** [link to the file](https://github.com/msali150p1/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
@@ -84,9 +84,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+I am confidently sure that CS would be my best choice as a Pre-CS student over IT. Since CS is known for its focus on programming , problem solving , and understanding how the world works with technology , I also thought entering this course would expand my knowledge in technology more further. Meanwhile IT for is were to apply , manage , and maintaining technology in people's needs. While I prefer Computer Science because of a more diverse technological fields , I believe that Computer Science would gave me more opportunities and discover different specific areas.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+My advice for them is that Pre- CS is not all about coding but more rather to learn more about the concepts , fundamentals and solving problems: Understanding how technology works in different ways. Technology and programming can be simple , medium or even complicated. There will be challenging activities and lessons, but do not pressure yourself to understand everything immediately and practicing can help you go further. Coding should be more fun to learn and understanding different concepts and hot it can able to apply real world.  Most importantly, make the most out of your experience because this strand can help you discover your interests and prepare you for college.
