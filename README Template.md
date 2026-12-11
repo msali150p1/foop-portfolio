@@ -38,7 +38,6 @@ Hi! I'm Mohammad. A learner from 12 Pre-CS Borgia. Throughout this year I am lea
 ## My Journey in Pre-CS
 
 ### Before and after
-### Before and after
 Before this strand, I thought programming was all about coding and fixing bugs in some simple way.
 Now, programming for me is were I learned how to think logically , solve problems step by step , and identifying bugs and errors.
 ### The program I'm proudest of
